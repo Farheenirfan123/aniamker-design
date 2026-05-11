@@ -1,0 +1,313 @@
+.col-lg-1{
+    width: 8%;
+}
+.col-lg-2{
+    width: 16%;
+}
+.col-lg-3{
+    width: 24%;
+}
+.col-lg-4{
+    width: 32%;
+}
+.col-lg-5{
+    width: 40%;
+}
+.col-lg-6{
+    width: 48%; 
+}
+.col-lg-7{
+    width: 56%;
+}
+.col-lg-8{
+    width: 64%;
+}
+.col-lg-9{
+    width: 72%;
+}
+.col-lg-10{
+  width: 80%;
+}
+
+.col-lg-11{
+    width: 88%;
+}
+.col-lg-12{
+    width: 96%;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-image:linear-gradient( purple, #1d0e30 );
+}
+.hero-section{
+    background-image: linear-gradient(blue, purple);
+}
+.row{
+    display: flex;
+}
+.nav-btn{
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 21px;
+    color: white;
+    padding: 7px 25px;
+}
+.login:hover{
+    box-shadow: 0px 4px 20px 4px rgba(251, 247, 247, 0.954);
+}
+.sign-up:hover{
+    box-shadow: 0px 5px 20px 4px rgba(242, 145, 47, 0.954);
+}
+.hero-heading{
+    font-size: 4em;
+    font-weight: bold;
+    font-family: DM Serif Display", sans;
+}
+.hero-text{
+    font-size: 1.2em;
+}
+.hero-button{
+    background-color: transparent;
+    border: 2px solid transparent;
+    color: white;
+    border-radius: 40px;
+    padding: 15px 40px;
+    font-size: 2em;
+    font-weight: bold;
+    font-family: DM Serif Display, sans;
+    background-image: linear-gradient(#4a22cc, #4a22cc), 
+                      linear-gradient(90deg, #ff00cc, #00f0ff);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+
+}
+.hero-button:hover{
+    box-shadow: 0px 0px 20px 5px purple,
+                0px 0px 20px 5px white;
+}
+.user-count{
+    color: #BD80FF;
+}
+.bg-orange{
+    background-color: orange;
+}
+.v-line{
+    border-left: 1px solid white;
+}
+.video-placeholder{
+    width: 100%;
+    max-width: 1005px;
+    box-shadow: 0px 15px 35px #7C7C7C33
+  
+}
+.video-section{
+    border-top-left-radius: 80px;
+    border-top-right-radius: 80px;
+    border: 1px solid white;
+      
+}
+.Effortless-video{
+    border: 7px solid transparent;
+    background-image: linear-gradient(#4a22cc, #4a22cc), 
+                      linear-gradient(90deg, #ff00cc, #00f0ff);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    border-radius: 25px;
+}
+.con-round{
+    border-radius: 90px;
+}
+.start-button{
+    font-weight: bold;
+    border: 2px solid transparent;
+    color: white;
+    border-radius: 40px;
+    background-color: blue;
+    background-image: linear-gradient(#4a22cc, #4a22cc), 
+                      linear-gradient(90deg, #ff00cc, #00f0ff);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    
+}
+.start-button:hover{
+    box-shadow: 0px 0px 20px 5px purple,
+                0px 0px 20px 5px white;
+
+}
+/* Tabs center */
+.nav {
+    justify-content: center;
+}
+
+/* Buttons normal state */
+.nav-pills .nav-link,
+.nav button {
+    background: transparent;
+    border: none;
+    color: black;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+/* Active tab */
+.nav-pills .nav-link.active,
+.nav button.active {
+    background: transparent !important;
+    color: purple !important;
+    border-bottom: 3px solid purple;
+}
+
+/* Remove bootstrap blue focus */
+.nav-link:focus,
+.nav-link:active {
+    color: purple !important;
+    box-shadow: none !important;
+}
+
+/* Hover */
+.nav button:hover {
+    color: purple;
+    
+}
+
+/* Container rounded */
+.tab-content {
+    border-radius: 20px;
+    background: #fff;
+    padding: 20px;
+}
+
+/* Image spacing */
+.tab-box img {
+    padding: 10px;
+    border-radius: 15px;
+}
+.Laurence-Chung{
+    width: 150px;
+    height: 150px;        
+    border-radius: 50%;
+    object-fit: cover;   
+}
+.end-section{
+    background-image: linear-gradient(blue, purple);
+}
+.Capture:hover{
+    border: 3px solid rgb(84, 84, 240);
+}
+
+@media screen and (max-width: 576px) { 
+    .hero-heading{
+        font-size: 2em;
+        margin-top: 10px;
+    }
+    .hero-button{
+        padding: 5px 20px;
+        font-size: 1em;
+    }
+    .hero-text{
+        margin-top: 20px;
+        font-size: 0.9em;
+    }
+    .user-count{
+        margin: 0;
+        
+    }
+    
+    #hero-video-desktop{
+    width: 80%;
+    max-width: 1005px;
+    transform: translate(13%, -40%);
+    }
+    #section-1-heading{
+        text-align: center;
+    }
+    #section-2-heading{
+        font-size: 1.5em;
+        margin: 0;
+    }
+    #section-2-text{
+        font-size: 1em;
+        margin: 0;
+    }
+  
+ 
+
+ }
+.video-box {
+    border-radius: 20px;
+}
+
+/* Mobile fix */
+@media (max-width: 768px) {
+    .video-box h2 {
+        font-size: 18px;
+    }
+
+    .video-box p {
+        font-size: 12px;
+    }
+}
+ 
+ @media screen and (min-width: 768px) {
+    #hero-video-desktop{
+    width: 80%;
+    max-width: 1005px;
+    transform: translate(13%, -10%);
+    }
+    #section-1-img{
+        width: 90%;
+        margin: 15px 25px;
+    }
+    
+  }
+  /* slider */
+.swiper {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.swiper-slide {
+  width: 320px; /* Card ki width yahan se control hogi */
+  height: auto;
+  transition: 0.3s;
+  border-radius: 20px;
+}
+
+.card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15); /* Soft shadow */
+}
+.footer{
+    background-color: #1d0e30;
+}
+.footer-heading {
+    color: orange;
+}
+ul li{
+    list-style: none;
+    line-height: 2;
+    font-size: large;
+    color: gray;
+}
+li a{
+    text-decoration: none;
+    color: grey;
+
+}
+ul li a:hover {
+    color: white;
+    text-decoration-line: underline;
+    text-decoration-color: orange;
+    text-decoration-thickness: 3px; 
+    text-underline-offset: 4px; 
+}
+.animaker-inc{
+    color: orange;
+    text-decoration: none;
+}
+.animaker-inc:hover{
+    color: white;
+}

@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animaker</title>
+    <link rel="stylesheet" href="Css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <!--AOS Animationlinks-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <div class="hero-section container-fluid p-2">
+        <div class="fixed-top" id="nav-scroll">
+            <div class="container py-2">
+                <nav class="navbar navbar-expand-lg">
+                    <div class="container-fluid">
+                        <a class="navbar-brand" href="#"><img src="images/image.png" alt="" width="150px"></a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                            aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse justify-content-end " id="navbarNavDropdown">
+                            <ul class="navbar-nav">
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle text-white mx-2" href="#" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Product
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item dropdown mx-2">
+                                    <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Resources
+                                    </a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-white mx-2" href="#">Features</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-white mx-2" href="#">Pricing</a>
+                                </li>
+                            </ul>
+                            <a href=""><button class="nav-btn mx-2 fw-boldn login">Login</button></a>
+                            <a href=""><button class="nav-btn mx-2 bg-orange fw-bold sign-up">Sign up</button></a>
+                            <i class="fa-solid fa-earth-africa fs-2 text-white"></i>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+
+        <section class="py-5">
+            <div class="container text-center text-white py-3">
+                <h1 class="hero-heading mt-5 py-1">
+                    The Future of
+                    <br>
+                    Animated Video Making Is Here
+                </h1>
+                <p class="hero-text mt-3">
+                    A breakthrough AI-Powered Animation Maker trusted by marketers, trainers,
+                    <br>
+                    and Fortune 500 teams to create explainer, training, promo, and onboarding videos — at scale.
+                </p>
+                <a href=""><button class="hero-button mt-5">Create For Free</button></a>
+
+                <div class="row justify-content-center p-5">
+                    <div class="col-lg-3 p-5 mt-2">
+                        <h2 class="user-count">35,000,000+ <br>
+                            USERS </h2>
+                    </div>
+                    <div class="marq col-lg-6 p-5">
+                        <marquee class="v-line" behavior="" direction="">
+                            <img class="p-4" src="images/Amazon.svg" alt="">
+                            <img class="p-4" src="images/Bosch.svg" alt="">
+                            <img class="p-4" src="images/Gsk.svg" alt="">
+                            <img class="p-4" src="images/McDonalds.svg" alt="">
+                            <img class="p-4" src="images/Truist.svg" alt="">
+                            <img class="p-4" src="images/Visa.svg" alt="">
+                        </marquee>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+    <!--video section-->
+    <div class="container-fluid con-round" style="background-color: #f8f9fa;">
+        <div class="container">
+            <video id="hero-video-desktop" class="desk-view video-placeholder hero-video" autoplay="" muted="" loop=""
+                playsinline="" poster="https://www.animaker.com/Animaker-Home/new-assets/Homepage-OG.webp"
+                title="Make your first video with Animaker AI" style="border-radius: 20px; display: block;">
+                <source src="" type="video/mp4" alt="Make your first video with Animaker AI">
+                <source src="https://www.animaker.com/Animaker-Home/new-assets/newhome-loop-video.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="container m-auto">
+            <div class="row justify-content-center">
+                <div class="col-lg-3" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <h2 class="h4 fw-bold" id="section-1-heading">Awards Galore!</h2>
+                    <p class="text-secondary" id="section-1-heading">
+                        Animaker is a globally recognized
+                        <br>
+                        platform, trusted worldwide.
+                    </p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <img class="img-fluid" src="images/new-badge.png" alt="" id="section-1-img">
+                </div>
+            </div>
+            <div class="container py-4 py-md-5">
+
+                <h1 class="hero-heading text-center fw-bold 
+                fs-md-2 fs-lg-1 mt-3 mt-md-5" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    Endless <span style="color: blueviolet;">AI video styles</span> at your
+                    <br class="d-none d-md-block">
+                    fingertips
+                </h1>
+
+                <p class="text-secondary fw-bold text-center 
+                    fs-5 fs-md-5 fs-lg-4 mt-2 mt-md-3 px-2 px-md-0" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-delay="200">
+                    Tap into a wide range of AI-powered video
+                    <br class="d-none d-md-block">
+                    types built for every use case!
+                </p>
+
+            </div>
+        </div>
+        <!-- Swiper -->
+        <div class="container swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/AI Animation.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/ai-clip.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/Ai Whiteboard.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/Gen-AI.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/AI Explainer.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/AI Infographics.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/ai-quiz.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="card">
+                        <img src="images/AI Avatar.png" class="card-img-top" alt="...">
+                    </div>
+                </div>
+            </div>
+            <div class="container mt-5 p-4">
+                <div class="swiper-pagination"></div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+        </div>
+
+        <div class="container mt-5 py-4">
+
+            <!-- Heading -->
+            <div class="text-center text-lg-start mb-4 p-4" data-aos="fade-up" data-aos-duration="1000"
+                data-aos-delay="200">
+                <h1 class="why-animaker fw-bold">
+                    Why <span style="color: blueviolet;">Animaker?</span>
+                </h1>
+
+                <p class="hero-text fw-bold text-secondary">
+                    Meet the World’s most complete <br>
+                    Animation & Video Making Tool
+                </p>
+            </div>
+
+            <!-- Video Card -->
+            <div class="position-relative rounded-4 overflow-hidden video-box">
+
+                <!-- Video -->
+                <div class="ratio ratio-16x9">
+                    <video class="w-100 h-100 object-fit-cover Effortless-video" autoplay muted loop playsinline>
+                        <source src="https://www.animaker.com/Animaker-Home/new-assets/Animaker-AI-New.mp4"
+                            type="video/mp4">
+                    </video>
+                </div>
+
+                <!-- Overlay Text -->
+                <div class="position-absolute top-0 start-0 p-3 p-md-5" data-aos="fade-up" data-aos-duration="1000"
+                    data-aos-delay="200">
+                    <h2 class="fw-bold text-dark">
+                        Effortless Creation Powered by Animaker AI
+                    </h2>
+
+                    <p class="text-secondary">
+                        Armed with AI powered tools, any person can now
+                        <br>
+                        create a studio quality animated video in an instant.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="container my-1">
+            <div class="row ">
+
+                <!-- Card 1 -->
+                <div class="col-12 col-md-6">
+                    <div class="position-relative rounded-4 overflow-hidden">
+
+                        <!-- Video -->
+                        <video class="w-100 h-100 object-fit-cover" autoplay muted loop playsinline
+                            style="border-radius:20px;">
+                            <source src="https://www.animaker.com/Animaker-Home/new-assets/Character-builder.mp4"
+                                type="video/mp4">
+                        </video>
+
+                        <!-- Overlay Text (Top Left) -->
+                        <div class="position-absolute top-0 start-0 p-3 p-md-4 overlay-text">
+                            <h2 class="fs-3 fw-bold">
+                                Super Powerful
+                                <br>
+                                Character Builder
+                            </h2>
+                            <p>
+                                Take it for a spin and build billions
+                                <br>
+                                of unique characters for your brand.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-12 col-md-6">
+                    <div class="position-relative rounded-4 overflow-hidden">
+
+                        <!-- Video -->
+                        <video class="w-100 h-100 object-fit-cover" autoplay muted loop playsinline
+                            style="border-radius:20px;">
+                            <source src="https://www.animaker.com/Animaker-Home/new-assets/Assets-Library-new.mp4"
+                                type="video/mp4">
+                        </video>
+
+                        <!-- Overlay Text -->
+                        <div class="position-absolute top-0 start-0 p-3 p-md-4 text-white overlay-text">
+                            <h2 class="fw-bold">
+                                World’s largest asset
+                                <br>
+                                and animation library
+                            </h2>
+                            <p>
+                                100M+ Stock media, 70K+ icons, and 30K+
+                                <br>
+                                music tracks & stickers to fuel your creativity.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="container my-2">
+            <div class="position-relative rounded-4 overflow-hidden">
+
+                <!-- Video -->
+                <video class="w-100 h-100 object-fit-cover" autoplay muted loop playsinline style="border-radius:20px;">
+                    <source src="https://www.animaker.com/Animaker-Home/new-assets/Templates.mp4" type="video/mp4">
+                </video>
+
+                <!-- Overlay Text -->
+                <div class="position-absolute top-0 start-0 p-3 p-md-5 overlay-text">
+                    <h2 class="fw-bold" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">1000s of Unique
+                        Video Templates</h2>
+                    <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                        Pick from 1000s of templates! Use them to create
+                        <br>
+                        videos in under 5 minutes!
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="container my-2">
+            <div class="position-relative rounded-4 overflow-hidden">
+
+                <!-- Video -->
+                <video class="w-100 h-100 object-fit-cover" id="video-editing-video" autoplay="" muted="" loop=""
+                    playsinline="" poster="https://www.animaker.com/Animaker-Home/new-assets/video-editing-graphic.webp"
+                    title="Video editing tools" style="border-radius: 25px;">
+                    <source src="https://www.animaker.com/Animaker-Home/new-assets/Video-Editing-Tools.mp4"
+                        type="video/mp4" alt="">
+                </video>
+
+                <!-- Overlay Text -->
+                <div class="position-absolute text-white top-0 start-0 p-3 p-md-5 overlay-text" data-aos="fade-up"
+                    data-aos-duration="2000" data-aos-delay="1000">
+                    <h2 class="fw-bold">25+ Video Editing Tools & Features</h2>
+                    <p>
+                        From basic video editing features like trimming and cropping to complex features
+                        <br>
+                        like video effects controller & green screen editor, Animaker has got it all.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+        <div class="container text-center my-4 py-4">
+            <div class="row">
+                <a href=""><button class="start-button h4 py-3 px-4 text-white">Start Amazing !</button></a>
+            </div>
+
+        </div>
+        <div class="container mt-5 py-4">
+
+            <!-- Heading -->
+            <div class="text-center text-lg-start mb-4 p-4" data-aos="fade-up" data-aos-duration="2000"
+                data-aos-delay="1000" data-aos-offset="300">
+                <h1 class="fw-bold" style="color: blueviolet;">
+                    Who is it for?
+                </h1>
+
+                <p class="hero-text fw-bold text-secondary">
+                    World class video creation <br>
+                    tool for everyone
+                </p>
+            </div>
+
+        </div>
+        <div class="container py-5" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1000">
+
+            <!-- Tabs -->
+            <ul class="nav nav-pills mb-4 border-bottom justify-content-center flex-wrap text-center" data-aos="fade-up"
+                data-aos-duration="2000" data-aos-delay="1000" data-aos-offset="300">
+                <li class="nav-item">
+                    <button class="nav-link active fw-bold" data-bs-toggle="pill" data-bs-target="#tab1">
+                        L&D <br> Teams
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab2">
+                        HR <br> Teams
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab3">
+                        Marketing <br> Sales
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab4">
+                        Internal <br> Comms
+                    </button>
+                </li>
+
+                <li class="nav-item">
+                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab5">
+                        Everyone <br> Else
+                    </button>
+                </li>
+            </ul>
+
+            <!-- Content -->
+            <div class="tab-content">
+
+                <!-- TAB 1 -->
+                <div class="tab-pane fade show active" id="tab1">
+                    <div class="py-4">
+                        <div class="row align-items-center text-center text-md-start">
+                            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                                <img class="img-fluid" src="images/Training-and-learning-graphic.webp">
+                            </div>
+                            <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="2000"
+                                data-aos-delay="1000" data-aos-offset="300">
+                                <h2 class="my-3 fw-bold">L&D Course Creators</h2>
+                                <p class="fs-5 fs-md-4 lh-base">
+                                    Create animated videos that enhance course engagement by simplifying complex
+                                    concepts
+                                    and transform learning into engaging experiences.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2 -->
+                <div class="tab-pane fade" id="tab2">
+                    <div class="py-4">
+                        <div class="row align-items-center text-center text-md-start">
+                            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                                <img class="img-fluid" src="images/hr-graphic.webp">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <h2 class="my-3 fw-bold">HR Teams</h2>
+                                <p class="fs-5 fs-md-4 lh-base">
+                                    Make super appealing onboarding, orientation, and compliance videos quickly
+                                    without depending on professional video creators.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 3 -->
+                <div class="tab-pane fade" id="tab3">
+                    <div class="py-4">
+                        <div class="row align-items-center text-center text-md-start">
+                            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                                <img class="img-fluid" src="images/Marketing-and-sales.webp">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <h2 class="my-3 fw-bold">
+                                    Marketers and Sales Professionals
+                                </h2>
+                                <p class="fs-5 fs-md-4 lh-base">
+                                    Create impactful videos for internal and external use. Engage your audience
+                                    and attract more clients with compelling content.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 4 -->
+                <div class="tab-pane fade" id="tab4">
+                    <div class="py-4">
+                        <div class="row align-items-center text-center text-md-start">
+                            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                                <img class="img-fluid" src="images/Internal-communications.webp">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <h2 class="my-3 fw-bold">Internal Communications</h2>
+                                <p class="fs-5 fs-md-4 lh-base">
+                                    Build a strong company culture with effective communication. Guide your team
+                                    using well-crafted animated videos.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 5 -->
+                <div class="tab-pane fade" id="tab5">
+                    <div class="py-4">
+                        <div class="row align-items-center text-center text-md-start">
+                            <div class="col-12 col-md-6 mb-4 mb-md-0">
+                                <img class="img-fluid" src="images/Everyone-else.webp">
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <h2 class="my-3 fw-bold">Everyone Else</h2>
+                                <p class="fs-5 fs-md-4 lh-base">
+                                    Whether it's a birthday wish, wedding invite, or personal resume,
+                                    create anything you want with ease.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="container mt-2 py-4">
+            <!-- Heading -->
+            <div class="text-center text-lg-start mb-4 p-4">
+                <h1 class="fw-bold" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    Top-notch Products <br>
+                    for <span style="color: blueviolet;">Top-notch Creators</span>
+                </h1>
+
+                <p class="hero-text fw-bold text-secondary" data-aos="fade-up" data-aos-duration="2000"
+                    data-aos-delay="2000" data-aos-offset="300">
+                    Dive deep into Animaker’s ecosystem
+                    <br>
+                    of Products designed for every type of creator
+                </p>
+            </div>
+
+        </div>
+        <div class="container py-4">
+            <div class="row flex-wrap g-2">
+                <div class="col-8" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="p-1 Capture" style="border-radius: 25px;">
+                        <a href=""><img class=" w-100 img-fluid" src="images/Capture.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+                </div>
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="Capture" style="border-radius: 25px;">
+                        <a href=""><img class="w-100 img-fluid" src="images/Capture2.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+                </div>
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="Capture" style="border-radius: 25px;">
+                        <a href=""><img class="w-100 img-fluid" src="images/Capture3.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+                </div>
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="Capture" style="border-radius: 25px;">
+                        <a href=""><img class="w-100 img-fluid" src="images/Capture4.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+                </div>
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="Capture" style="border-radius: 25px;">
+                        <a href=""><img class="w-100 img-fluid" src="images/Capture5.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+                </div>
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="Capture" style="border-radius: 25px;">
+                        <a href=""><img class="w-100 img-fluid" src="images/Capture6.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+
+                </div>
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="Capture" style="border-radius: 25px;">
+                        <a href=""><img class="w-100 img-fluid" src="images/Capture7.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+
+                </div>
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
+                    data-aos-offset="300">
+                    <div class="Capture" style="border-radius: 25px;">
+                        <a href=""><img class="w-100 img-fluid" src="images/Capture8.JPG" alt=""
+                                style="border-radius: 25px;"></a>
+                    </div>
+
+                </div>
+            </div>
+            <div class="text-center text-lg-start mb-4 p-4">
+                <h1 class="fw-bold py-4" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+                    <span style="color: blueviolet;">Our Users Love Us</span> <br>
+                    For A Good Reason
+                </h1>
+            </div>
+        </div>
+        <div class="container" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+            <div class="col-12 bg-white border" style="border-radius: 25px;">
+                <div class="row flex-wrap">
+
+                    <!-- LEFT SIDE -->
+                    <div class="col-12 col-md-6 py-5">
+                        <div class="col-3 px-5">
+                            <img class="Laurence-Chung rounded-circle" src="images/Laurence-Chung.webp" alt="">
+                        </div>
+
+                        <div class="Laurence-Chung-info">
+                            <h2 class="px-5 my-4 fw-bold">Laurence Chung</h2>
+                            <p class="px-5">Global Brand Manager</p>
+
+                            <p class="p-5 fs-5">
+                                At GSK, we wanted to use animated videos for a
+                                plethora of different use cases. From marketing to
+                                L&D, animated videos helped us communicate easily
+                                and effectively. We have created over 2000+ videos
+                                using Animaker & saved $1.4 Million dollars.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT SIDE -->
+                    <div class="col-12 col-md-6 py-5 px-5" style="border-left: 2px solid rgb(223, 216, 216);">
+                        <div class="Laurence-Chung-info text-md-start text-center">
+                            <h1 class="fw-bold">2000+</h1>
+                            <p>Videos created so far</p>
+
+                            <h1 class="fw-bold">$1.4 Million</h1>
+                            <p class="fs-5">
+                                Cost saved for the server
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="container py-5">
+            <div class="col-12">
+                <div class="row align-items-center">
+
+                    <!-- TEXT -->
+                    <div class="col-12 col-md-6 py-3" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+                        <p class="fs-3 fw-bold px-3 text-center text-md-start">
+                            All the security you will ever need
+                        </p>
+                    </div>
+
+                    <!-- IMAGES -->
+                    <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+                        <div class="row justify-content-center text-center">
+
+                            <div class="col-4 col-md-3 mb-3">
+                                <img class="img-fluid" src="images/GDPR.png" alt="">
+                            </div>
+
+                            <div class="col-4 col-md-3 mb-3">
+                                <img class="img-fluid" src="images/ISO.webp" alt="">
+                            </div>
+
+                            <div class="col-4 col-md-3 mb-3">
+                                <img class="img-fluid" src="images/CyberGRX.png" alt="">
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!--ACCORDIAN-->
+        <div class="col-12" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+            <h1 class="text-center py-md-5 fw-bold">Frequently Asked Questions</h1>
+        </div>
+        <div class="container py-5" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+            <div class="accordion accordion-flush" id="accordionFlushExample">
+                <!-- 1 -->
+                <div class="accordion-item py-3 bg-transparent border-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold bg-transparent shadow-none" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#flush-collapseOne">
+                            What is Animaker?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseOne" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fs-5 bg-white border rounded-4">
+                            Animaker is an AI-powered animation platform that enables anyone to create studio-quality
+                            animated videos in minutes using a single text prompt, without prior animation or design
+                            experience.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2 -->
+                <div class="accordion-item py-3 bg-transparent border-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold bg-transparent shadow-none" type="button"
+                            data-bs-toggle="collapse" class="border bottom-1" data-bs-target="#flush-collapseTwo">
+                            How to use Animaker?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseTwo" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fs-5 bg-white border rounded-4">
+                            To create an animated video, log in to Animaker, enter your idea as a text prompt, and let
+                            the AI generate a studio-quality animated video with animated characters, properties, and
+                            voiceovers. If you want to refine it further, you can do it using the Advanced Edit feature.
+                            Here is a detailed walkthrough on <a class="text-decoration-none" style="color: purple;"
+                                href="">how to create a video with Animaker.</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 -->
+                <div class="accordion-item py-3 bg-transparent border-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold bg-transparent shadow-none" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#flush-collapseThree">
+                            How much does Animaker cost?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseThree" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fs-5 bg-white border rounded-4">
+                            Animaker offers a free plan for getting started with animation. In addition, Animaker offers
+                            4 premium plans (Basic, Starter, Pro & Enterprise) with advanced features. Check out the <a
+                                href="" class="text-decoration-none" style="color: purple;">pricing page</a> for more
+                            detailed info.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 -->
+                <div class="accordion-item py-3 bg-transparent border-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold bg-transparent shadow-none" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#flush-collapseFour">
+                            Is Animaker free?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseFour" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fs-5 bg-white border rounded-4">
+                            Yes, Animaker is free to use. Our free plan lets you create and download animated videos
+                            with basic animation tools, limited premium assets, and watermarked exports. In addition to
+                            the free plan, Animaker offers 4 premium plans (Basic, Starter, Pro & Enterprise) with
+                            advanced features. Check out the pricing page to know more in detail.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5 -->
+                <div class="accordion-item py-3 bg-transparent border-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold bg-transparent shadow-none" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#flush-collapseFive">
+                            What features does Animaker offer?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseFive" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fs-5 bg-white border rounded-4">
+                            Animaker offers AI-powered tools like text-to-animation, whiteboard and infographic videos,
+                            a custom character builder, AI voiceovers, AI translation, and auto-subtitles in multiple
+                            languages—along with 1,000+ templates, millions of stock assets, live collaboration, and 4K
+                            exports to help you create professional animated videos in minutes.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6 -->
+                <div class="accordion-item py-3 bg-transparent border-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold bg-transparent shadow-none" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#flush-collapseSix">
+                            Does Animaker support AI voiceovers?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseSix" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fs-5 bg-white border rounded-4">
+                            Yes, Animaker supports AI voiceovers. It includes a built-in AI voice generator that
+                            converts text into natural-sounding voiceovers in 180+ languages and accents with up to 99%
+                            accuracy. You can choose from multiple AI voices, adjust tone and speed, and automatically
+                            sync narration with your project scenes.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7 -->
+                <div class="accordion-item py-3 bg-transparent border-2">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed fw-bold bg-transparent shadow-none" type="button"
+                            data-bs-toggle="collapse" data-bs-target="#flush-collapseSeven">
+                            What types of videos can you create?
+                        </button>
+                    </h2>
+                    <div id="flush-collapseSeven" class="accordion-collapse collapse"
+                        data-bs-parent="#accordionFlushExample">
+                        <div class="accordion-body fs-5 bg-white border rounded-4">
+                            Animaker lets you create a wide range of animated videos, including cartoon, 2D, whiteboard,
+                            explainer, infographic, training, product demo, presentation, HR and onboarding, marketing,
+                            and social media videos. You can also create AI avatar trainer videos and subtitle-based
+                            videos for multilingual audiences.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="container py-5">
+            <div class="end-section col-12 my-3 text-center py-5 border" style="border-radius: 70px;">
+                <h1 class="fw-bold text-white py-4" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1000">
+                    The world is waiting <br>
+                    for your first video!</h1>
+                <a href=""><button class="hero-button mt-3" data-aos="fade-up" data-aos-duration="2000"
+                        data-aos-delay="2000">Create For Free</button></a>
+
+            </div>
+        </div>
+    </div>
+    <div class="footer container-fluid">
+        <div class="container py-3">
+            <footer>
+                <div class="col-12 footer-heading py-3">
+                    <h2 class="h4 fw-bold py-4 px-4">Animaker Use Cases</h2>
+                </div>
+
+                <div class="col-12">
+                    <div class="row justify-content-center">
+
+                        <!-- Column 1 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">Trending now</p>
+                            <ul class="px-4">
+                                <li>
+                                    <a href="">
+                                        PPT to Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Presentation Software
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Voice Generator
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Animaker Deck
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Youtube Intro
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        LinkedIn Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Trailer Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Birthday Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Tutorial Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Invitation Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Music Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Cartoon Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Book Trailer
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Anniversary video
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">For Business</p>
+                            <ul class="px-4">
+                                <li>
+                                    <a href="">
+                                        AI Course Creator
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Training Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Explainer Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Business Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Video Presentation
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Marketing Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Corporate Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Slideshow Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Instagram Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Youtube Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Advertisement Video
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">For Work</p>
+                            <ul class="px-4">
+                                <li>
+                                    <a href="">
+                                        Resume Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Intro Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Outro Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Text Animation
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Logo Animation
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Promo Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Video Marketing
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Commercial V
+                                        ideo
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 4 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">For Everything else</p>
+                            <ul class="px-4">
+                                <li>
+                                    <a href="">
+                                        Independence Day Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Mother's Day Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        St. Patrick's day video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Easter Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Women's day Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Valentine's Day Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Friendship Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Hanukkah Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Lyric Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Doodle Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Video Scribing
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Photo Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Halloween Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Black Friday Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Cyber Monday Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Thanksgiving Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Holiday Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Christmas Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        New Year Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Ramadan Video
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Holi Video
+                                    </a>
+                                </li>
+
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-12 footer-heading py-3">
+                    <h2 class="h4 fw-bold py-4 px-4">Helpful Links</h2>
+                </div>
+
+                <div class="col-12">
+                    <div class="row justify-content-center">
+
+                        <!-- Column 1 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">Products</p>
+                            <ul class="px-4">
+                                <li>
+                                    <a href="">
+                                        Script Generator
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Music Visualizer
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Video maker
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        2D animation software
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Whiteboard video maker
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Infographic Video maker
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Vertical Video maker
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        AI Video Editor
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        GIF maker
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Picmaker - Graphic Design
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        YouTube Thumbnail Maker
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Youtube Banner Maker
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Animaker voice
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Makers Academy
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        L&D ROI Calculator
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Animaker: Animation Maker - iOS
+                                        App
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">Company</p>
+                            <ul class="px-4">
+                                <li><a href="">About us</a></li>
+                                <li><a href="">Why Animaker</a></li>
+                                <li><a href="">Jobs</a></li>
+                                <li><a href="">Partner Program</a></li>
+                                <li><a href="">Case Studies</a></li>
+                                <li><a href="">Terms</a></li>
+                                <li><a href="">Security Policy</a></li>
+                                <li><a href="">Press</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">Support</p>
+                            <ul class="px-4">
+                                <li>
+                                    <a href="">
+                                        Tutorials
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Templates
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        FAQ
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Training
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        Contact
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="">
+                                        What's New</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 4 -->
+                        <div class="col-12 col-md-6 col-lg-3 mb-4">
+                            <p class="fs-5 fw-bold text-white px-4">Animaker</p>
+                            <ul class="px-4">
+                                <li>USA</li>
+                                <li>1160 Battery Street Suite 100, San Francisco, CA 94111, USA.</li>
+                                <li><a href="">help@animaker.com</a></li>
+
+                                <div class="row">
+                                    <div class="col-12 col-sm-6 col-lg-3">
+                                        <ul class="d-flex gap-3 m-0 p-0">
+                                            <li>
+                                                <a href="">
+                                                    <i class="fa-brands fa-facebook-f fs-4">
+                                                    </i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="">
+                                                    <i class="fa-brands fa-instagram fs-4">
+                                                    </i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="">
+                                                    <i class="fa-brands fa-youtube fs-4"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="">
+                                                    <i class="fa-brands fa-twitter fs-4"></i>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="">
+                                                    <i class="fa-brands fa-linkedin-in fs-4"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                        <a href="">
+                                            <img class="py-3" src="images/ios-store.webp" alt="" width="120">
+                                        </a>
+                                    </div>
+                                </div>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container text-center py-3">
+                    <div class="col-12">
+                        <a href="">
+                            <img class="img-fluid" src="images/footer-logo.webp" alt="" width="150px">
+                        </a>
+                        <h1 class="text-white fw-bold py-3">Videos,<span style="color: orange;">Done Right!</span>
+                        </h1>
+                        <p class="text-white">Copyright © 2026
+                            <a class="animaker-inc" href="">Animaker Inc,</a>
+                            All rights reserved
+                        </p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="javascript/srcipt.js"></script>
+</body>
+
+</html>

@@ -16,19 +16,25 @@
     <!--AOS Animationlinks-->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
+
 <body>
     <div class="hero-section container-fluid p-2">
         <div class="fixed-top" id="nav-scroll">
             <div class="container py-2">
-                <nav class="navbar navbar-expand-lg">
+                <nav class="navbar navbar-expand-lg navbar-light">
                     <div class="container-fluid">
                         <a class="navbar-brand" href="#"><img src="images/image.png" alt="" width="150px"></a>
-                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                            data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
-                            aria-label="Toggle navigation">
+                        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#navbarNavDropdown">
                             <span class="navbar-toggler-icon"></span>
                         </button>
                         <div class="collapse navbar-collapse justify-content-end " id="navbarNavDropdown">
+
+                            <button class="nav-close-btn d-lg-none" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarNavDropdown">
+                                &times;
+                            </button>
+
                             <ul class="navbar-nav">
                                 <li class="nav-item dropdown">
                                     <a class="nav-link dropdown-toggle text-white mx-2" href="#" role="button"
@@ -59,7 +65,7 @@
                                     <a class="nav-link text-white mx-2" href="#">Pricing</a>
                                 </li>
                             </ul>
-                            <a href=""><button class="nav-btn mx-2 fw-boldn login">Login</button></a>
+                            <a href=""><button class="nav-btn mx-2 fw-bold login ">Login</button></a>
                             <a href=""><button class="nav-btn mx-2 bg-orange fw-bold sign-up">Sign up</button></a>
                             <i class="fa-solid fa-earth-africa fs-2 text-white"></i>
                         </div>
@@ -68,54 +74,51 @@
             </div>
         </div>
 
-        <section class="py-5">
-            <div class="container text-center text-white py-3">
-                <h1 class="hero-heading mt-5 py-1">
-                    The Future of
-                    <br>
-                    Animated Video Making Is Here
-                </h1>
-                <p class="hero-text mt-3">
-                    A breakthrough AI-Powered Animation Maker trusted by marketers, trainers,
-                    <br>
-                    and Fortune 500 teams to create explainer, training, promo, and onboarding videos — at scale.
-                </p>
-                <a href=""><button class="hero-button mt-5">Create For Free</button></a>
+      <section class="py-5">
+    <div class="container text-center text-white py-3">
+        <h1 class="hero-heading mt-5 py-1">
+            The Future of
+            <br>
+            Animated Video Making Is Here
+        </h1>
+        <p class="hero-text mt-3">
+            A breakthrough AI-Powered Animation Maker trusted by marketers, trainers,
+            <br>
+            and Fortune 500 teams to create explainer, training, promo, and onboarding videos — at scale.
+        </p>
+        <a href=""><button class="hero-button mt-5">Create For Free</button></a>
 
-                <div class="row justify-content-center p-5">
-                    <div class="col-lg-3 p-5 mt-2">
-                        <h2 class="user-count">35,000,000+ <br>
-                            USERS </h2>
-                    </div>
-                    <div class="marq col-lg-6 p-5">
-                        <marquee class="v-line" behavior="" direction="">
-                            <img class="p-4" src="images/Amazon.svg" alt="">
-                            <img class="p-4" src="images/Bosch.svg" alt="">
-                            <img class="p-4" src="images/Gsk.svg" alt="">
-                            <img class="p-4" src="images/McDonalds.svg" alt="">
-                            <img class="p-4" src="images/Truist.svg" alt="">
-                            <img class="p-4" src="images/Visa.svg" alt="">
-                        </marquee>
-                    </div>
-                </div>
+        <div class="row justify-content-center align-items-center p-3">
+    <div class="col-lg-3 text-center mb-4">
+        <h2 class="user-count">35,000,000+ <br>
+            USERS </h2>
+    </div>
+    <div class="col-12 col-lg-9 marq">
+        <marquee class="v-line" behavior="scroll" direction="left" scrollamount="5">
+            <img class="brand-logo" src="images/Amazon.svg" alt="">
+            <img class="brand-logo" src="images/Bosch.svg" alt="">
+            <img class="brand-logo" src="images/Gsk.svg" alt="">
+            <img class="brand-logo" src="images/McDonalds.svg" alt="">
+            <img class="brand-logo" src="images/Truist.svg" alt="">
+            <img class="brand-logo" src="images/Visa.svg" alt="">
+        </marquee>
+    </div>
+</div>
 
-            </div>
-        </section>
+    </div>
+</section>
 
     </div>
     <!--video section-->
     <div class="container-fluid con-round" style="background-color: #f8f9fa;">
-        <div class="container">
-            <video id="hero-video-desktop" class="desk-view video-placeholder hero-video" autoplay="" muted="" loop=""
-                playsinline="" poster="https://www.animaker.com/Animaker-Home/new-assets/Homepage-OG.webp"
-                title="Make your first video with Animaker AI" style="border-radius: 20px; display: block;">
-                <source src="" type="video/mp4" alt="Make your first video with Animaker AI">
-                <source src="https://www.animaker.com/Animaker-Home/new-assets/newhome-loop-video.mp4" type="video/mp4">
-            </video>
-        </div>
+      <div class="my-final-container ">
+    <video class="my-final-video" autoplay muted loop playsinline>
+        <source src="https://www.animaker.com/Animaker-Home/new-assets/newhome-loop-video.mp4" type="video/mp4">
+    </video>
+</div>
         <div class="container m-auto">
             <div class="row justify-content-center">
-                <div class="col-lg-3" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                <div class="col-lg-3" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
                     <h2 class="h4 fw-bold" id="section-1-heading">Awards Galore!</h2>
                     <p class="text-secondary" id="section-1-heading">
                         Animaker is a globally recognized
@@ -123,22 +126,22 @@
                         platform, trusted worldwide.
                     </p>
                 </div>
-                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
                     <img class="img-fluid" src="images/new-badge.png" alt="" id="section-1-img">
                 </div>
             </div>
             <div class="container py-4 py-md-5">
 
                 <h1 class="hero-heading text-center fw-bold 
-                fs-md-2 fs-lg-1 mt-3 mt-md-5" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                fs-md-2 fs-lg-1 mt-3 mt-md-5" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
                     Endless <span style="color: blueviolet;">AI video styles</span> at your
                     <br class="d-none d-md-block">
                     fingertips
                 </h1>
 
                 <p class="text-secondary fw-bold text-center 
-                    fs-5 fs-md-5 fs-lg-4 mt-2 mt-md-3 px-2 px-md-0" data-aos="fade-up" data-aos-duration="1000"
-                    data-aos-delay="200">
+                    fs-5 fs-md-5 fs-lg-4 mt-2 mt-md-3 px-2 px-md-0" data-aos="fade-up" data-aos-duration="600"
+                    data-aos-delay="100">
                     Tap into a wide range of AI-powered video
                     <br class="d-none d-md-block">
                     types built for every use case!
@@ -202,8 +205,8 @@
         <div class="container mt-5 py-4">
 
             <!-- Heading -->
-            <div class="text-center text-lg-start mb-4 p-4" data-aos="fade-up" data-aos-duration="1000"
-                data-aos-delay="200">
+            <div class="text-center text-lg-start mb-4 p-4" data-aos="fade-up" data-aos-duration="600"
+                data-aos-delay="0">
                 <h1 class="why-animaker fw-bold">
                     Why <span style="color: blueviolet;">Animaker?</span>
                 </h1>
@@ -226,8 +229,8 @@
                 </div>
 
                 <!-- Overlay Text -->
-                <div class="position-absolute top-0 start-0 p-3 p-md-5" data-aos="fade-up" data-aos-duration="1000"
-                    data-aos-delay="200">
+                <div class="position-absolute top-0 start-0 p-3 p-md-5" data-aos="fade-up" data-aos-duration="600"
+                    data-aos-delay="0">
                     <h2 class="fw-bold text-dark">
                         Effortless Creation Powered by Animaker AI
                     </h2>
@@ -259,8 +262,7 @@
                         <!-- Overlay Text (Top Left) -->
                         <div class="position-absolute top-0 start-0 p-3 p-md-4 overlay-text">
                             <h2 class="fs-3 fw-bold">
-                                Super Powerful
-                                <br>
+                                Super Powerful <br>
                                 Character Builder
                             </h2>
                             <p>
@@ -313,9 +315,9 @@
 
                 <!-- Overlay Text -->
                 <div class="position-absolute top-0 start-0 p-3 p-md-5 overlay-text">
-                    <h2 class="fw-bold" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">1000s of Unique
+                    <h2 class="fw-bold" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">1000s of Unique
                         Video Templates</h2>
-                    <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <p data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
                         Pick from 1000s of templates! Use them to create
                         <br>
                         videos in under 5 minutes!
@@ -338,7 +340,7 @@
 
                 <!-- Overlay Text -->
                 <div class="position-absolute text-white top-0 start-0 p-3 p-md-5 overlay-text" data-aos="fade-up"
-                    data-aos-duration="2000" data-aos-delay="1000">
+                    data-aos-duration="700" data-aos-delay="100">
                     <h2 class="fw-bold">25+ Video Editing Tools & Features</h2>
                     <p>
                         From basic video editing features like trimming and cropping to complex features
@@ -356,168 +358,106 @@
             </div>
 
         </div>
-        <div class="container mt-5 py-4">
+        <section class="container py-5">
+    
+    <div class="text-center mb-5">
+        <h1 class="fw-bold" style="color: blueviolet;">Who is it for?</h1>
+        <p class="fw-bold text-secondary fs-5">World class video creation tool for everyone</p>
+    </div>
 
-            <!-- Heading -->
-            <div class="text-center text-lg-start mb-4 p-4" data-aos="fade-up" data-aos-duration="2000"
-                data-aos-delay="1000" data-aos-offset="300">
-                <h1 class="fw-bold" style="color: blueviolet;">
-                    Who is it for?
-                </h1>
+    <ul class="nav nav-pills scroll-tabs mb-4 border-bottom" role="tablist">
+    <li class="nav-item">
+        <button class="nav-link active fw-bold" data-bs-toggle="pill" data-bs-target="#tab1">L&D <br> Teams</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab2">HR <br> Teams</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab3">Marketing <br> Sales</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab4">Internal <br> Comms</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab5">Everyone <br> Else</button>
+    </li>
+</ul>
 
-                <p class="hero-text fw-bold text-secondary">
-                    World class video creation <br>
-                    tool for everyone
-                </p>
-            </div>
-
-        </div>
-        <div class="container py-5" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1000">
-
-            <!-- Tabs -->
-            <ul class="nav nav-pills mb-4 border-bottom justify-content-center flex-wrap text-center" data-aos="fade-up"
-                data-aos-duration="2000" data-aos-delay="1000" data-aos-offset="300">
-                <li class="nav-item">
-                    <button class="nav-link active fw-bold" data-bs-toggle="pill" data-bs-target="#tab1">
-                        L&D <br> Teams
-                    </button>
-                </li>
-
-                <li class="nav-item">
-                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab2">
-                        HR <br> Teams
-                    </button>
-                </li>
-
-                <li class="nav-item">
-                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab3">
-                        Marketing <br> Sales
-                    </button>
-                </li>
-
-                <li class="nav-item">
-                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab4">
-                        Internal <br> Comms
-                    </button>
-                </li>
-
-                <li class="nav-item">
-                    <button class="nav-link fw-bold" data-bs-toggle="pill" data-bs-target="#tab5">
-                        Everyone <br> Else
-                    </button>
-                </li>
-            </ul>
-
-            <!-- Content -->
-            <div class="tab-content">
-
-                <!-- TAB 1 -->
-                <div class="tab-pane fade show active" id="tab1">
-                    <div class="py-4">
-                        <div class="row align-items-center text-center text-md-start">
-                            <div class="col-12 col-md-6 mb-4 mb-md-0">
-                                <img class="img-fluid" src="images/Training-and-learning-graphic.webp">
-                            </div>
-                            <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="2000"
-                                data-aos-delay="1000" data-aos-offset="300">
-                                <h2 class="my-3 fw-bold">L&D Course Creators</h2>
-                                <p class="fs-5 fs-md-4 lh-base">
-                                    Create animated videos that enhance course engagement by simplifying complex
-                                    concepts
-                                    and transform learning into engaging experiences.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
+    <div class="tab-content">
+        
+        <div class="tab-pane fade show active" id="tab1">
+            <div class="row align-items-center justify-content-center text-center text-md-start">
+                <div class="col-md-5 mb-4">
+                    <img class="img-fluid" src="images/Training-and-learning-graphic.webp" alt="L&D">
                 </div>
-
-                <!-- TAB 2 -->
-                <div class="tab-pane fade" id="tab2">
-                    <div class="py-4">
-                        <div class="row align-items-center text-center text-md-start">
-                            <div class="col-12 col-md-6 mb-4 mb-md-0">
-                                <img class="img-fluid" src="images/hr-graphic.webp">
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <h2 class="my-3 fw-bold">HR Teams</h2>
-                                <p class="fs-5 fs-md-4 lh-base">
-                                    Make super appealing onboarding, orientation, and compliance videos quickly
-                                    without depending on professional video creators.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
+                <div class="col-md-5">
+                    <h2 class="fw-bold mb-3">L&D Course Creators</h2>
+                    <p class="fs-5 text-secondary">Create animated videos that enhance course engagement by simplifying complex concepts and transform learning into engaging experiences.</p>
                 </div>
-
-                <!-- TAB 3 -->
-                <div class="tab-pane fade" id="tab3">
-                    <div class="py-4">
-                        <div class="row align-items-center text-center text-md-start">
-                            <div class="col-12 col-md-6 mb-4 mb-md-0">
-                                <img class="img-fluid" src="images/Marketing-and-sales.webp">
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <h2 class="my-3 fw-bold">
-                                    Marketers and Sales Professionals
-                                </h2>
-                                <p class="fs-5 fs-md-4 lh-base">
-                                    Create impactful videos for internal and external use. Engage your audience
-                                    and attract more clients with compelling content.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- TAB 4 -->
-                <div class="tab-pane fade" id="tab4">
-                    <div class="py-4">
-                        <div class="row align-items-center text-center text-md-start">
-                            <div class="col-12 col-md-6 mb-4 mb-md-0">
-                                <img class="img-fluid" src="images/Internal-communications.webp">
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <h2 class="my-3 fw-bold">Internal Communications</h2>
-                                <p class="fs-5 fs-md-4 lh-base">
-                                    Build a strong company culture with effective communication. Guide your team
-                                    using well-crafted animated videos.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- TAB 5 -->
-                <div class="tab-pane fade" id="tab5">
-                    <div class="py-4">
-                        <div class="row align-items-center text-center text-md-start">
-                            <div class="col-12 col-md-6 mb-4 mb-md-0">
-                                <img class="img-fluid" src="images/Everyone-else.webp">
-                            </div>
-                            <div class="col-12 col-md-6">
-                                <h2 class="my-3 fw-bold">Everyone Else</h2>
-                                <p class="fs-5 fs-md-4 lh-base">
-                                    Whether it's a birthday wish, wedding invite, or personal resume,
-                                    create anything you want with ease.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
             </div>
         </div>
+
+        <div class="tab-pane fade" id="tab2">
+            <div class="row align-items-center justify-content-center text-center text-md-start">
+                <div class="col-md-5 mb-4">
+                    <img class="img-fluid" src="images/hr-graphic.webp" alt="HR">
+                </div>
+                <div class="col-md-5">
+                    <h2 class="fw-bold mb-3">HR Teams</h2>
+                    <p class="fs-5 text-secondary">Make super appealing onboarding, orientation, and compliance videos quickly without depending on professional video creators.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="tab3">
+            <div class="row align-items-center justify-content-center text-center text-md-start">
+                <div class="col-md-5 mb-4">
+                    <img class="img-fluid" src="images/Marketing-and-sales.webp" alt="Marketing">
+                </div>
+                <div class="col-md-5">
+                    <h2 class="fw-bold mb-3">Marketers and Sales Professionals</h2>
+                    <p class="fs-5 text-secondary">Create impactful videos for internal and external use. Engage your audience and attract more clients with compelling content.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="tab4">
+            <div class="row align-items-center justify-content-center text-center text-md-start">
+                <div class="col-md-5 mb-4">
+                    <img class="img-fluid" src="images/Internal-communications.webp" alt="Internal Comms">
+                </div>
+                <div class="col-md-5">
+                    <h2 class="fw-bold mb-3">Internal Communications</h2>
+                    <p class="fs-5 text-secondary">Build a strong company culture with effective communication. Guide your team using well-crafted animated videos.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tab-pane fade" id="tab5">
+            <div class="row align-items-center justify-content-center text-center text-md-start">
+                <div class="col-md-5 mb-4">
+                    <img class="img-fluid" src="images/Everyone-else.webp" alt="Everyone Else">
+                </div>
+                <div class="col-md-5">
+                    <h2 class="fw-bold mb-3">Everyone Else</h2>
+                    <p class="fs-5 text-secondary">Whether it's a birthday wish, wedding invite, or personal resume, create anything you want with ease.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
         <div class="container mt-2 py-4">
             <!-- Heading -->
             <div class="text-center text-lg-start mb-4 p-4">
-                <h1 class="fw-bold" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <h1 class="fw-bold" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0"
+                    data-aos-offset="80">
                     Top-notch Products <br>
                     for <span style="color: blueviolet;">Top-notch Creators</span>
                 </h1>
 
-                <p class="hero-text fw-bold text-secondary" data-aos="fade-up" data-aos-duration="2000"
-                    data-aos-delay="2000" data-aos-offset="300">
+                <p class="hero-text fw-bold text-secondary" data-aos="fade-up" data-aos-duration="600"
+                    data-aos-delay="100" data-aos-offset="80">
                     Dive deep into Animaker’s ecosystem
                     <br>
                     of Products designed for every type of creator
@@ -527,59 +467,59 @@
         </div>
         <div class="container py-4">
             <div class="row flex-wrap g-2">
-                <div class="col-8" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-8" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="p-1 Capture" style="border-radius: 25px;">
                         <a href=""><img class=" w-100 img-fluid" src="images/Capture.JPG" alt=""
                                 style="border-radius: 25px;"></a>
                     </div>
                 </div>
-                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="Capture" style="border-radius: 25px;">
                         <a href=""><img class="w-100 img-fluid" src="images/Capture2.JPG" alt=""
                                 style="border-radius: 25px;"></a>
                     </div>
                 </div>
-                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="Capture" style="border-radius: 25px;">
                         <a href=""><img class="w-100 img-fluid" src="images/Capture3.JPG" alt=""
                                 style="border-radius: 25px;"></a>
                     </div>
                 </div>
-                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="Capture" style="border-radius: 25px;">
                         <a href=""><img class="w-100 img-fluid" src="images/Capture4.JPG" alt=""
                                 style="border-radius: 25px;"></a>
                     </div>
                 </div>
-                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="Capture" style="border-radius: 25px;">
                         <a href=""><img class="w-100 img-fluid" src="images/Capture5.JPG" alt=""
                                 style="border-radius: 25px;"></a>
                     </div>
                 </div>
-                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="Capture" style="border-radius: 25px;">
                         <a href=""><img class="w-100 img-fluid" src="images/Capture6.JPG" alt=""
                                 style="border-radius: 25px;"></a>
                     </div>
 
                 </div>
-                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="Capture" style="border-radius: 25px;">
                         <a href=""><img class="w-100 img-fluid" src="images/Capture7.JPG" alt=""
                                 style="border-radius: 25px;"></a>
                     </div>
 
                 </div>
-                <div class="col-4" data-aos="zoom-in" data-aos-duration="2000" data-aos-delay="2000"
-                    data-aos-offset="300">
+                <div class="col-4" data-aos="zoom-in" data-aos-duration="500" data-aos-delay="0"
+                    data-aos-offset="80">
                     <div class="Capture" style="border-radius: 25px;">
                         <a href=""><img class="w-100 img-fluid" src="images/Capture8.JPG" alt=""
                                 style="border-radius: 25px;"></a>
@@ -588,13 +528,13 @@
                 </div>
             </div>
             <div class="text-center text-lg-start mb-4 p-4">
-                <h1 class="fw-bold py-4" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+                <h1 class="fw-bold py-4" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
                     <span style="color: blueviolet;">Our Users Love Us</span> <br>
                     For A Good Reason
                 </h1>
             </div>
         </div>
-        <div class="container" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+        <div class="container" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
             <div class="col-12 bg-white border" style="border-radius: 25px;">
                 <div class="row flex-wrap">
 
@@ -639,14 +579,14 @@
                 <div class="row align-items-center">
 
                     <!-- TEXT -->
-                    <div class="col-12 col-md-6 py-3" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+                    <div class="col-12 col-md-6 py-3" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
                         <p class="fs-3 fw-bold px-3 text-center text-md-start">
                             All the security you will ever need
                         </p>
                     </div>
 
                     <!-- IMAGES -->
-                    <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+                    <div class="col-12 col-md-6" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
                         <div class="row justify-content-center text-center">
 
                             <div class="col-4 col-md-3 mb-3">
@@ -668,10 +608,10 @@
             </div>
         </div>
         <!--ACCORDIAN-->
-        <div class="col-12" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+        <div class="col-12" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
             <h1 class="text-center py-md-5 fw-bold">Frequently Asked Questions</h1>
         </div>
-        <div class="container py-5" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="2000">
+        <div class="container py-5" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
             <div class="accordion accordion-flush" id="accordionFlushExample">
                 <!-- 1 -->
                 <div class="accordion-item py-3 bg-transparent border-2">
@@ -810,15 +750,17 @@
         </div>
         <div class="container py-5">
             <div class="end-section col-12 my-3 text-center py-5 border" style="border-radius: 70px;">
-                <h1 class="fw-bold text-white py-4" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1000">
+                <h1 class="fw-bold text-white py-4" data-aos="fade-up" data-aos-duration="600" data-aos-delay="0">
                     The world is waiting <br>
                     for your first video!</h1>
-                <a href=""><button class="hero-button mt-3" data-aos="fade-up" data-aos-duration="2000"
-                        data-aos-delay="2000">Create For Free</button></a>
+                <a href=""><button class="hero-button mt-3" data-aos="fade-up" data-aos-duration="600"
+                        data-aos-delay="100">Create For Free</button></a>
 
             </div>
         </div>
     </div>
+
+  
     <div class="footer container-fluid">
         <div class="container py-3">
             <footer>

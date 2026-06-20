@@ -43,6 +43,33 @@ body{
 .hero-section{
     background-image: linear-gradient(blue, purple);
 }
+
+.my-final-container {
+        width: 100% !important;
+        display: block !important;
+        text-align: center !important; /* Ye center force karega */
+        padding-bottom: 25px !important;
+        margin-bottom: 20px !important;
+        transform: translateY(-30px); 
+        margin-bottom: -100px; 
+        position: relative;
+        z-index: 5;
+      
+    }
+
+    .my-final-video {
+        width: 90% !important;       /* Mobile par 90% width */
+        max-width: 350px !important; /* Mobile limit */
+        height: auto !important;
+        display: inline-block !important; /* Center hone ke liye */
+        margin: 0 auto !important;
+        border-radius: 25px;
+    }
+    @media (min-width: 992px) {
+        .my-final-video {
+            max-width: 700px !important; /* Desktop par bada size */
+        }
+    }
 .row{
     display: flex;
 }
@@ -92,20 +119,141 @@ body{
 .bg-orange{
     background-color: orange;
 }
-.v-line{
-    border-left: 1px solid white;
-}
-.video-placeholder{
+.marq {
     width: 100%;
-    max-width: 1005px;
-    box-shadow: 0px 15px 35px #7C7C7C33
-  
+    overflow: hidden;
 }
-.video-section{
-    border-top-left-radius: 80px;
-    border-top-right-radius: 80px;
-    border: 1px solid white;
-      
+
+.marq marquee {
+    width: 100%;
+}
+
+.brand-logo {
+    height: 28px;
+    width: auto;
+    margin: 0 35px;
+    display: inline-block;
+    vertical-align: middle;
+    opacity: 0.85;
+}
+@media (max-width: 767px) {
+    .brand-logo {
+        height: 20px;
+        margin: 0 20px;
+    }
+}
+/* ============================
+   RESPONSIVE FIXES - REST OF PAGE
+   ============================ */
+
+/* Awards / Section 1 */
+@media (max-width: 768px) {
+    #section-1-heading {
+        text-align: center;
+    }
+    #section-1-img {
+        width: 100%;
+        margin: 15px 0;
+    }
+}
+
+/* Why Animaker heading */
+@media (max-width: 768px) {
+    .why-animaker {
+        font-size: 1.8em;
+        text-align: center;
+    }
+}
+
+/* Video Card (Effortless Creation) */
+@media (max-width: 768px) {
+    .video-box {
+        border-radius: 16px;
+    }
+    .video-box .position-absolute {
+        position: relative !important;
+        padding: 15px !important;
+        background: #fff;
+    }
+    .video-box h2 {
+        font-size: 20px;
+    }
+    .video-box p {
+        font-size: 16px;
+    }
+}
+
+/* Character Builder + Asset Library cards */
+@media (max-width: 768px) {
+    .overlay-text {
+        position: relative !important;
+        padding: 12px !important;
+        border-radius: 0 0 16px 16px;
+    }
+    .overlay-text h2 {
+        font-size: 20px !important;
+    }
+    .overlay-text p {
+        font-size: 16px !important;
+    }
+    .overlay-text br {
+        display: none;
+    }
+}
+
+/* Templates / Video Editing sections */
+@media (max-width: 768px) {
+    .position-relative.rounded-4.overflow-hidden video {
+        aspect-ratio: 4/5;
+        object-fit: cover;
+    }
+}
+
+/* Start Amazing button */
+@media (max-width: 576px) {
+    .start-button {
+        font-size: 1em;
+        padding: 10px 20px !important;
+    }
+}
+
+/* Top-notch Products grid (Capture images) */
+@media (max-width: 576px) {
+    .Capture img {
+        border-radius: 14px !important;
+    }
+}
+
+/* Testimonial (Laurence Chung) */
+@media (max-width: 768px) {
+    .Laurence-Chung {
+        width: 90px;
+        height: 90px;
+    }
+    .Laurence-Chung-info h2,
+    .Laurence-Chung-info h1 {
+        font-size: 1.3em;
+        text-align: center;
+    }
+    .Laurence-Chung-info p {
+        font-size: 0.9em;
+        padding: 0 15px !important;
+        text-align: center;
+    }
+    .col-12.bg-white.border .col-3 {
+        width: 100%;
+        text-align: center;
+        padding: 0 !important;
+        margin-bottom: 10px;
+    }
+}
+
+/* Security icons row */
+@media (max-width: 576px) {
+    .fs-3.fw-bold {
+        font-size: 1.3em !important;
+        text-align: center;
+    }
 }
 .Effortless-video{
     border: 7px solid transparent;
@@ -135,54 +283,20 @@ body{
                 0px 0px 20px 5px white;
 
 }
-/* Tabs center */
-.nav {
-    justify-content: center;
-}
+.scroll-tabs {
+        display: flex !important;
+        flex-wrap: nowrap !important; /* Ye tabs ko ek hi line mein force karega */
+        overflow-x: auto; /* Agar space kam hui to scrollbar aa jayega */
+        scrollbar-width: none; /* Scrollbar hide karne ke liye */
+    }
 
-/* Buttons normal state */
-.nav-pills .nav-link,
-.nav button {
-    background: transparent;
-    border: none;
-    color: black;
-    font-size: 1.5em;
-    font-weight: bold;
-}
+    .scroll-tabs::-webkit-scrollbar {
+        display: none; /* Chrome/Safari ke liye scrollbar hide */
+    }
 
-/* Active tab */
-.nav-pills .nav-link.active,
-.nav button.active {
-    background: transparent !important;
-    color: purple !important;
-    border-bottom: 3px solid purple;
-}
-
-/* Remove bootstrap blue focus */
-.nav-link:focus,
-.nav-link:active {
-    color: purple !important;
-    box-shadow: none !important;
-}
-
-/* Hover */
-.nav button:hover {
-    color: purple;
-    
-}
-
-/* Container rounded */
-.tab-content {
-    border-radius: 20px;
-    background: #fff;
-    padding: 20px;
-}
-
-/* Image spacing */
-.tab-box img {
-    padding: 10px;
-    border-radius: 15px;
-}
+    .scroll-tabs .nav-item {
+        flex: 0 0 auto; /* Buttons ko shrink hone se rokega */
+    }
 .Laurence-Chung{
     width: 150px;
     height: 150px;        
@@ -194,6 +308,91 @@ body{
 }
 .Capture:hover{
     border: 3px solid rgb(84, 84, 240);
+}
+@media (max-width: 991px) {
+    .navbar-collapse {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: #fff;
+        z-index: 1050;
+        padding: 50px 18px 15px;
+        overflow-y: auto;
+        display: none;
+    }
+
+    .navbar-collapse.show {
+        display: block;
+    }
+
+    .nav-close-btn {
+        position: absolute;
+        top: 15px;
+        right: 18px;
+        background: none;
+        border: none;
+        font-size: 20px;
+        color: #333;
+        z-index: 1060;
+        line-height: 1;
+        padding: 5px;
+    }
+
+    .navbar-nav {
+        width: 100%;
+    }
+
+    .navbar-nav .nav-item,
+    .navbar-nav .nav-link {
+        width: 100%;
+    }
+
+    .navbar-collapse .nav-link {
+        color: #1a1a2e !important;
+        padding: 12px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 15px;
+    }
+
+    .navbar-collapse .dropdown-toggle::after {
+        position: absolute;
+        right: 0;
+        top: 16px;
+    }
+
+    .navbar-collapse .login,
+    .navbar-collapse .sign-up {
+        margin: 10px 0 !important;
+        padding: 7px 25px;
+        border-radius: 30px;
+        font-size: 14px;
+        display: block;
+        text-decoration: none !important;
+
+    }
+
+    .navbar-collapse .login {
+        background: #fff;
+        color: #ff7a5c;
+        border: 1px solid #ff7a5c;
+
+    }
+
+    .navbar-collapse .sign-up {
+        background: #ff7a5c;
+        color: #fff;
+        border: none;
+    }
+
+    .navbar-collapse .fa-earth-africa {
+        color: #1a1a2e !important;
+        font-size: 16px !important;
+        padding: 12px 0;
+        display: block;
+        border-bottom: 1px solid #eee;
+    }
 }
 
 @media screen and (max-width: 576px) { 

@@ -47,4 +47,11 @@ window.addEventListener("scroll", function () {
     }
     
 });
-AOS.init()
+
+AOS.init({
+    duration: 600,   // animation speed (ms) - fast & smooth
+    easing: 'ease-out-cubic',
+    once: true,      // animate only once, no repeat lag on scroll
+    offset: 80,      // trigger a bit earlier
+    delay: 0
+});
